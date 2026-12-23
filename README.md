@@ -1,6 +1,6 @@
 # Gemma Studio
 
-**Gemma Studio** is a mobile-first computational oncology web application (vanilla HTML/CSS/JS frontend paired with zero-dependency Netlify Functions v2).
+**Gemma Studio** is a computational oncology web application (vanilla HTML/CSS/JS frontend paired with zero-dependency Netlify Functions v2).
 
 Gemma Studio implements a novel two-model oncology workflow:
 1. **Conversational Research & Coding Brain — Amazon Ergo (`amazon/ergo-1.0`)**: Formulates therapeutic hypotheses, orchestrates agentic tool calls, interprets transcriptomic shifts, and outputs production-grade Python/Scanpy single-cell analysis code.
